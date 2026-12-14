@@ -145,6 +145,7 @@
     man-pages
     nodejs_24
     gdb
+    sqlite
 
     pulseaudio
     anki-bin
@@ -155,6 +156,7 @@
     openvpn
 
     claude-code
+
   ];
 
   programs.fzf = {
