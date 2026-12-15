@@ -145,6 +145,7 @@
     man-pages
     nodejs_24
     gdb
+    binutils
     sqlite
 
     pulseaudio
