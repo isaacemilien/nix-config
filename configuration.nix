@@ -147,6 +147,7 @@
     gdb
     binutils
     sqlite
+    tldr
 
     pulseaudio
     anki-bin
